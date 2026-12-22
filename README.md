@@ -86,7 +86,7 @@ trade channel).
 
 ## Setup
 
-You need: Node.js 20.6+, a free
+You need: Node.js 22.19+, a free
 [Cloudflare account](https://dash.cloudflare.com/sign-up), a GitHub account,
 and Manage Server permission on the Discord server you're deploying into.
 
